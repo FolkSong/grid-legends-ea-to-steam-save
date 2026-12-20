@@ -1,0 +1,13 @@
+# Keep private saves and local test output out of a public repository.
+output/
+input/
+private/
+*.mem
+*.exe
+*.bin
+*.obj
+*.log
+*.zip
+QKRHMYXE
+NXDSMWW.BWW
+savegame@profile#*
